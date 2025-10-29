@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <title>BL4CKEYE Photography</title>
+</head>
+<body>
+
+<header>
+  <img src="bl4ckeye logo new.jpg.png" alt="Logo">
+  <nav>
+    <a href="#hero">HOME</a>
+    <a href="#prijzen">PRIJZEN</a>
+    <a href="#booking">BOOK ONS</a>
+    <a href="#about">OVER MIJ</a>
+    <a href="#gallery">PHOTO ALBUM</a>
+  </nav>
+</header>
+
+<section class="hero" id="hero">
+  <div class="slideshow hero-slideshow">
+    <img src="Example1.jpg" class="active">
+    <img src="Example2.jpg">
+    <img src="Example3.jpg">
+  </div>
+  <div class="overlay"></div>
+  <div class="hero-content">
+    <h1>BL4CKEYE PHOTOGRAPHY</h1>
+    <p>Momenten vastleggen met passie en creativiteit</p>
+  </div>
+</section>
+
+<section id="prijzen">
+  <div class="slideshow prijs-slideshow">
+    <img src="Voorbeeld1.jpg" class="active">
+    <img src="Voorbeeld2.jpg">
+    <img src="Voorbeeld3.jpg">
+  </div>
+  <div class="overlay"></div>
+  <div class="prijs-container">
+    <div class="price-list">
+      <div class="price-category">
+        <h3>📷 FOTOGRAFIE</h3>
+        <p>FEESTJES</p>
+        <p class="prijs-bedrag">SRD 500 PER UUR</p>
+        <p>HUWELIJKEN</p>
+        <p class="prijs-bedrag">SRD 450 PER UUR</p>
+        <p>FOTOSHOOTS</p>
+        <p class="prijs-bedrag">SRD 750 PER UUR</p>
+      </div>
+      <div class="price-category">
+        <h3>🎬 VIDEOGRAFIE</h3>
+        <p>SHORTMOVIE</p>
+        <p class="prijs-bedrag">SRD 1500</p>
+        <p>ALGEMEEN</p>
+        <p class="prijs-bedrag">SRD 450 PER UUR</p>
+        <p>RECLAMES</p>
+        <p class="prijs-bedrag">SRD 2000</p>
+      </div>
+    </div>
+    <div class="prijs-extra-onder">
+      <p>LET OP!!</p>
+      <p>VERVOERSKOSTEN ZIJN EXCLUSIEF!!</p>
+      <p>LEVERING GESCHIEDT PER MAIL/APP/USB STICK/LINK!!</p>
+    </div>
+  </div>
+</section>
+
+<section id="booking">
+  <div class="slideshow booking-slideshow">
+    <img src="Boeking1.jpg" class="active">
+    <img src="Boeking2.jpg">
+    <img src="Boeking3.jpg">
+  </div>
+  <div class="overlay"></div>
+  <div class="booking-form-container">
+    <h2>Boeking</h2>
+    <form action="send_booking.php" method="POST">
+      <input type="text" name="naam" placeholder="Naam" required>
+      <input type="text" name="adres" placeholder="Adres" required>
+      <input type="email" name="email" placeholder="E-mail" required>
+      <input type="tel" name="telefoon" placeholder="Telefoonnummer" required>
+      <select name="type_shoot" id="type_shoot" required>
+        <option value="">Kies type shoot</option>
+        <option value="foto">Foto</option>
+        <option value="video">Video</option>
+      </select>
+      <select name="foto_opties" id="foto_opties" style="display:none;">
+        <option value="">Kies fototype</option>
+        <option value="feestjes">Feestjes</option>
+        <option value="huwelijken">Huwelijken</option>
+      </select>
+      <select name="video_opties" id="video_opties" style="display:none;">
+        <option value="">Kies videotype</option>
+        <option value="shortmovie">Shortmovie</option>
+        <option value="algemeen">Algemeen</option>
+      </select>
+      <input type="number" name="aantal_uren" placeholder="Aantal uren" required>
+      <input type="text" name="tijd" placeholder="Van hoelaat tot hoelaat" required>
+      <button type="submit">Verstuur</button>
+    </form>
+  </div>
+</section>
+
+<section id="gallery">
+  <h2>PHOTO ALBUM</h2>
+  <div class="gallery-container">
+    <!-- 12 foto's -->
+    <div class="gallery-item"><img src="foto1.jpg"></div>
+    <div class="gallery-item"><img src="foto2.jpg"></div>
+    <div class="gallery-item"><img src="foto3.jpg"></div>
+    <div class="gallery-item"><img src="foto4.jpg"></div>
+    <div class="gallery-item"><img src="foto5.jpg"></div>
+    <div class="gallery-item"><img src="foto6.jpg"></div>
+    <div class="gallery-item"><img src="foto7.jpg"></div>
+    <div class="gallery-item"><img src="foto8.jpg"></div>
+    <div class="gallery-item"><img src="foto9.jpg"></div>
+    <div class="gallery-item"><img src="foto10.jpg"></div>
+    <div class="gallery-item"><img src="foto11.jpg"></div>
+    <div class="gallery-item"><img src="foto12.jpg"></div>
+  </div>
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img id="lightbox-img" class="lightbox-content">
+  </div>
+</section>
+
+<section id="about">
+  <div class="slideshow about-slideshow">
+    <img src="About1.jpg" class="active">
+    <img src="About2.jpg">
+    <img src="About3.jpg">
+  </div>
+  <div class="overlay"></div>
+  <div class="about-content glass-box">
+    <h2>Over Mij</h2>
+    <p>Ik ben BL4CKEYE, een gepassioneerde fotograaf en videograaf die momenten vastlegt met creativiteit en precisie.</p>
+    <p>
+      <a href="https://www.facebook.com/bl4ckeyephotography" target="_blank">Facebook</a> |
+      <a href="https://wa.me/1234567890" target="_blank">WhatsApp</a>
+    </p>
+  </div>
+</section>
+
+<!-- KALENDER -->
+<section id="calendar" class="section-box">
+  <h2>Beschikbaarheid</h2>
+  <div class="calendar-container">
+    <div class="month-header">
+      <button id="prevMonth">◀</button>
+      <h3 id="monthYear"></h3>
+      <button id="nextMonth">▶</button>
+    </div>
+    <div class="calendar-grid" id="calendarGrid"></div>
+    <div class="legend">
+      <span class="dot available"></span> Beschikbaar
+      <span class="dot booked"></span> Bezet
+    </div>
+  </div>
+</section>
+
+
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #0e0e0e;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(20, 20, 20, 0.9);
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  width: 100px;
+  border-radius: 10px;
+}
+
+.menu-toggle {
+  font-size: 26px;
+  background: none;
+  border: none;
+  color: white;
+}
+
+.mobile-nav {
+  display: none;
+  flex-direction: column;
+  background: #111;
+  position: absolute;
+  top: 60px;
+  left: 0;
+  width: 100%;
+}
+
+.mobile-nav a {
+  color: white;
+  text-decoration: none;
+  padding: 15px;
+  border-bottom: 1px solid #333;
+}
+
+.mobile-nav a:hover {
+  background: #222;
+}
+
+/* HERO */
+.hero {
+  background: url("hero.jpg") center/cover no-repeat;
+  height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(4px);
+}
+
+.hero-text {
+  text-align: center;
+  position: relative;
+  z-index: 1;
+}
+
+.hero h1 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 16px;
+}
+
+/* SECTIONS */
+.section-box {
+  padding: 25px;
+  text-align: center;
+}
+
+.price-card {
+  background: rgba(255,255,255,0.08);
+  margin: 15px 0;
+  padding: 15px;
+  border-radius: 12px;
+  backdrop-filter: blur(8px);
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form button {
+  width: 100%;
+  padding: 10px;
+  margin: 8px 0;
+  border: none;
+  border-radius: 8px;
+  font-size: 15px;
+}
+
+.booking-form button {
+  background: #e63946;
+  color: white;
+  font-weight: 600;
+}
+
+.booking-form button:hover {
+  background: #ff4757;
+}
+
+/* GALLERIJ */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* ABOUT */
+.glass-box {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 12px;
+  padding: 20px;
+}
+
+.socials a {
+  display: inline-block;
+  color: white;
+  margin: 5px 10px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.socials a:hover {
+  color: #ff4757;
+}
+/* CALENDAR */
+.calendar-container {
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 15px;
+  backdrop-filter: blur(8px);
+  margin-top: 10px;
+}
+
+.month-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #fff;
+}
+
+.month-header button {
+  background: #e63946;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 18px;
+  padding: 6px 10px;
+}
+
+#monthYear {
+  font-weight: 600;
+  font-size: 18px;
+}
+
+.calendar-grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 4px;
+  margin-top: 10px;
+}
+
+.calendar-day {
+  padding: 10px 0;
+  border-radius: 8px;
+  text-align: center;
+  color: #fff;
+  font-size: 14px;
+}
+
+.calendar-day.available {
+  background: rgba(46, 204, 113, 0.6); /* Groen */
+}
+
+.calendar-day.booked {
+  background: rgba(231, 76, 60, 0.6); /* Rood */
+}
+
+.legend {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  font-size: 14px;
+  color: #ccc;
+}
+
+.dot {
+  width: 12px;
+  height: 12px;
+  display: inline-block;
+  border-radius: 50%;
+  margin-right: 5px;
+}
+
+.dot.available {
+  background: #2ecc71;
+}
+
+.dot.booked {
+  background: #e74c3c;
+}
